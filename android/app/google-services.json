@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "236158867110",
+    "project_id": "notes-shalla-e5733",
+    "storage_bucket": "notes-shalla-e5733.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:236158867110:android:5f792e9753f0b31448c667",
+        "android_client_info": {
+          "package_name": "com.example.notesapp"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyCWdtkPIw1SX00l0ZApWRgyU0IHY9W3TWE"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
